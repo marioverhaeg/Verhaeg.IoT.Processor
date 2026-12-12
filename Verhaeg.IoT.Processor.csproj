@@ -37,8 +37,4 @@
     <Content Include="README.md" PackagePath="" />
   </ItemGroup>
 
-  <Target Name="PostBuild" AfterTargets="PostBuildEvent">
-    <Exec Command="D:\DataMario\Ontwikkeling\IoT\Scripts\GITHUB_Commit_Components.bat Verhaeg.IoT.Processor" />
-  </Target>
-
 </Project>
